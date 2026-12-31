@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node (if you add tests or tools later)
+node_modules/
+package-lock.json
+npm-debug.log*
+
+# Local builds and test output
+SPMJ-Bioreactor.html
+*.png
+*.log
+.env
+.env.*
